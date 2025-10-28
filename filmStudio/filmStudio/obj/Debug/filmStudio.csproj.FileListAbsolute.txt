@@ -1,0 +1,7 @@
+G:\local e\C#\filmStudio\filmStudio\bin\Debug\filmStudio.exe.config
+G:\local e\C#\filmStudio\filmStudio\bin\Debug\filmStudio.exe
+G:\local e\C#\filmStudio\filmStudio\bin\Debug\filmStudio.pdb
+G:\local e\C#\filmStudio\filmStudio\obj\Debug\filmStudio.csproj.AssemblyReference.cache
+G:\local e\C#\filmStudio\filmStudio\obj\Debug\filmStudio.csproj.CoreCompileInputs.cache
+G:\local e\C#\filmStudio\filmStudio\obj\Debug\filmStudio.exe
+G:\local e\C#\filmStudio\filmStudio\obj\Debug\filmStudio.pdb
